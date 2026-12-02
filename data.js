@@ -780,12 +780,12 @@ const DOGS = [
 ,
   {
     "id": "ifggscxgccfo08uh",
-    "age": "adult",
+    "age": "puppy",
     "size": "small",
     "neuter": "unknown",
     "img": "d_ifggscxgccfo08uh.jpg",
-    "zh": { "name": "白穗", "breed": "串串", "gender": "妹妹", "ageText": "年龄待确认", "tags": ["奶油卷毛", "安静", "新同学"], "story": "白穗是2026年10月19日来到寿昌中队的奶油色小卷毛，五公斤。她的档案还很薄：性格栏写着待更新，故事都还来不及发生。但领养日那天，她穿着彩点小纱裙，安安静静趴在会场的地板上，不闹也不抢，像在很认真地等一件事。一只在陌生热闹里也能这样安静等待的小狗，心里多半住着温柔。等我们更了解她，就把她的故事补在这里——也许到那天之前，她已经先等到家了。", "more": "2026年10月19日入所（寿昌中队），5公斤，疫苗驱虫安排中；性格档案更新中。" },
-    "en": { "name": "Baisui", "breed": "Mixed", "gender": "Female", "ageText": "Age TBC", "tags": ["Cream curls", "Quiet", "New arrival"], "story": "Baisui arrived at the Shouchang station on Oct 19, 2026 — a five-kilogram cream-colored scruff. Her file is still thin: personality to be updated, her stories yet to happen. But at the adoption day event she lay quietly on the floor in a little confetti-dot dress, calm amid all the noise, as if patiently waiting for one particular thing. A dog who can wait this gently in a strange, busy place most likely carries a soft heart. We will fill in her story as we learn her — though with luck, she will have found home before we do.", "more": "Arrived Oct 19, 2026 (Shouchang station); 5 kg; vaccination underway; personality file in progress." }
+    "zh": { "name": "白穗", "breed": "串串", "gender": "妹妹", "ageText": "4个月左右", "tags": ["奶油卷毛", "安静", "新同学"], "story": "白穗是2026年10月19日来到寿昌中队的奶油色小卷毛，五公斤。她的档案还很薄：性格栏写着待更新，故事都还来不及发生。但领养日那天，她穿着彩点小纱裙，安安静静趴在会场的地板上，不闹也不抢，像在很认真地等一件事。一只在陌生热闹里也能这样安静等待的小狗，心里多半住着温柔。等我们更了解她，就把她的故事补在这里——也许到那天之前，她已经先等到家了。——11月更新：她已住进中转家庭，确认是2026年夏天出生的四个月小奶狗。胆子还是有点小，看人的眼神怯生生、却满是渴望爱；爱吃零食，和中转家的原住民相处愉快。她的故事，开始有内容了。", "more": "2026年10月19日入所（寿昌中队），5公斤，疫苗驱虫安排中；性格档案更新中。" },
+    "en": { "name": "Baisui", "breed": "Mixed", "gender": "Female", "ageText": "About 4 months", "tags": ["Cream curls", "Quiet", "New arrival"], "story": "Baisui arrived at the Shouchang station on Oct 19, 2026 — a five-kilogram cream-colored scruff. Her file is still thin: personality to be updated, her stories yet to happen. But at the adoption day event she lay quietly on the floor in a little confetti-dot dress, calm amid all the noise, as if patiently waiting for one particular thing. A dog who can wait this gently in a strange, busy place most likely carries a soft heart. We will fill in her story as we learn her — though with luck, she will have found home before we do. November update: she now lives with a foster family, confirmed a four-month-old summer puppy. Still a little shy, she watches people with timid, love-hungry eyes, adores treats, and gets along happily with the resident pets. Her story has begun to fill in.", "more": "Arrived Oct 19, 2026 (Shouchang station); 5 kg; vaccination underway; personality file in progress." }
   }
 ];
 
